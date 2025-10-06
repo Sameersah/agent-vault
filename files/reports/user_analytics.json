@@ -1,0 +1,32 @@
+{
+  "report_date": "2024-01-20",
+  "total_users": 1250,
+  "active_users": 890,
+  "new_registrations": 45,
+  "user_roles": {
+    "user": 1100,
+    "analyst": 25,
+    "admin": 5
+  },
+  "activity_metrics": {
+    "daily_active_users": 450,
+    "weekly_active_users": 780,
+    "monthly_active_users": 890
+  },
+  "engagement": {
+    "average_session_duration": "12.5 minutes",
+    "pages_per_session": 4.2,
+    "bounce_rate": 0.15
+  },
+  "geographic_distribution": {
+    "North America": 45,
+    "Europe": 30,
+    "Asia": 20,
+    "Other": 5
+  },
+  "device_breakdown": {
+    "desktop": 60,
+    "mobile": 35,
+    "tablet": 5
+  }
+}

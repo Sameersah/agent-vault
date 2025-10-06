@@ -1,0 +1,30 @@
+{
+  "application": {
+    "name": "Agentic Shopping System",
+    "version": "1.0.0",
+    "environment": "production"
+  },
+  "database": {
+    "host": "localhost",
+    "port": 5432,
+    "name": "agentic_shopping",
+    "pool_size": 10,
+    "timeout": 30
+  },
+  "api": {
+    "rate_limit": 1000,
+    "timeout": 30,
+    "max_retries": 3
+  },
+  "features": {
+    "shopping_enabled": true,
+    "analytics_enabled": true,
+    "admin_panel_enabled": true,
+    "file_management_enabled": true
+  },
+  "security": {
+    "jwt_expiry": 3600,
+    "password_min_length": 8,
+    "max_login_attempts": 5
+  }
+}

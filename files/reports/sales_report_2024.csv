@@ -1,0 +1,11 @@
+Date,Product,Quantity,Revenue,User_ID,Status
+2024-01-15,Laptop Pro,2,2999.98,user_001,completed
+2024-01-15,Wireless Mouse,5,99.95,user_002,completed
+2024-01-16,Gaming Keyboard,1,149.99,user_003,completed
+2024-01-16,Monitor 27",1,399.99,user_004,completed
+2024-01-17,USB Cable,10,49.90,user_005,completed
+2024-01-17,Headphones,3,299.97,user_006,completed
+2024-01-18,Webcam,2,199.98,user_007,completed
+2024-01-18,Desk Lamp,4,159.96,user_008,completed
+2024-01-19,Phone Case,8,79.92,user_009,completed
+2024-01-19,Power Bank,2,99.98,user_010,completed

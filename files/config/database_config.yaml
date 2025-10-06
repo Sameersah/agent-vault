@@ -1,0 +1,26 @@
+database:
+  host: localhost
+  port: 5432
+  name: agentic_shopping
+  user: postgres
+  password: postgres
+  pool_size: 10
+  timeout: 30
+  ssl: false
+
+connections:
+  max_connections: 100
+  min_connections: 5
+  connection_timeout: 30
+  idle_timeout: 600
+
+backup:
+  enabled: true
+  schedule: "0 2 * * *"
+  retention_days: 30
+  location: "/backups"
+
+monitoring:
+  slow_query_threshold: 1000
+  log_queries: true
+  metrics_enabled: true
